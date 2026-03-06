@@ -11,10 +11,6 @@ public non-sealed class ComplexTask extends Task {
         this.tasks = new ArrayList<>();
     }
 
-    public int getId() {
-        return id;
-    }
-
     public void addSubTask(Task task) {
         tasks.add(task);
     }
